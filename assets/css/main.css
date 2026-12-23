@@ -157,6 +157,15 @@ main.with-sidebar > div, .post, .post-summary { max-width: var(--prose); }
 /* ---------- blog ---------- */
 .byline { margin: 0.25rem 0 0; }
 .post-date { color: var(--muted); margin: 0.25rem 0 0; }
+/* Post tables: ruled, bold header, striped rows; code may wrap so no column gets crushed. */
+.post table { width: 100%; margin: 1rem 0 1.5rem; font-size: 0.9em; line-height: 1.4; border: 1px solid var(--rule-2); }
+.post th, .post td { padding: 0.45rem 0.6rem; border: 1px solid var(--rule); text-align: left; }
+.post thead th { background: var(--paper-3); font-weight: 700; border-bottom: 2px solid var(--rule-2); }
+.post tbody tr:nth-child(even) { background: var(--paper-2); }
+.post td code { white-space: normal; overflow-wrap: anywhere; }
+.post td:first-child { font-weight: 700; min-width: 7.5rem; }
+.post td:last-child { min-width: 11rem; }
+@media (max-width: 47.99em) { .post table { display: block; overflow-x: auto; } }
 .label { display: inline-block; padding: 0.2em 0.6em 0.3em; border-radius: 0.25em; background: var(--link); color: #fff; font-size: 0.7em; font-weight: 700; vertical-align: middle; }
 .label-warning { background: #f0ad4e; color: #222; }
 .post-summary + hr { margin-top: 2.5rem; }
