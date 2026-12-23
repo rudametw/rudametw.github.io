@@ -146,8 +146,8 @@ Check the configuration, then start a session:
 
 ```bash
 opencode debug config                     # parses and shows the merged config
-cd my-project && opencode                 # Shift+Tab switches build/plan, /models switches model
-opencode -m ragarenn/ilaas/qwen-3.8-27b   # or pick the model on the command line
+cd my-project && opencode                 # Shift+Tab switches build/plan, /models (Ctrl+X m) switches model
+opencode run -m ragarenn/ilaas/mistral-small-4-119b "Summarise README.md"   # one-shot with a chosen model
 ```
 
 ## 3. Claude Code: through a hardened 9router
